@@ -1,0 +1,47 @@
+# AI Orchestration Workflow - Git Ignore
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor directories and files
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.swp
+*.swo
+*~
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Optional: Task tracking artifacts
+# Uncomment the line below if you don't want to commit task tracking files
+# task-tracking/TASK_*/
+
+# Keep the registry and template files
+!task-tracking/registry.md
+!task-tracking/.gitkeep
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+/video-key-points-en.md
+/video-youtube-description-ar.md
+/video-thumbnail-canva-prompt.md
+/video-script-context-engineering.md
+/video-script-context-engineering-en.md
+/video-key-points.md
